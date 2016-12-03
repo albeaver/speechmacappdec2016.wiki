@@ -1,0 +1,2 @@
+#Here are the guidelines for the hackathon
+![Rules](https://cludmg.dm2302.livefilestore.com/y3m5fvLLep0RCCWiRVN_GbWL7Sr9R4x2vAkROzJvBachZs2h8Oi_2-iwYzncyZGI6YXmT62KCJC1UkVuMaQpOc9C6LSD2-Lk_Nzrvzq0LgFjp6zPLBX3zPjH5boyh23x8VJg6KjuO4AUOUfFBew1OtgLhm0DhrJAIXH17W7HlWJH_Q?width=1080&height=720&cropmode=none)
